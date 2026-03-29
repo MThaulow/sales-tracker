@@ -1,0 +1,20 @@
+{
+  "name": "sales-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^10.16.0",
+    "recharts": "^2.8.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
